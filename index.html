@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Graduación - Eliú 🎓</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <!-- Fondo con sparkles -->
+    <div class="sparkle-bg"></div>
+
+    <!-- Pantalla inicial -->
+    <div id="initial-screen" class="initial-screen">
+        <h1>Te invito a mi Graduación</h1>
+        <p>Un momento especial para celebrar juntos</p>
+        <button id="start-btn">Comenzar</button>
+    </div>
+
+    <!-- Cortinas -->
+    <div id="curtain-container" class="curtain-container">
+        <div class="curtain left"></div>
+        <div class="curtain right"></div>
+    </div>
+
+    <!-- Contenido principal -->
+    <div id="main-content" class="main-content">
+        <header>
+            <!-- Flechita al lado del título ↓ -->
+            <div class="title-with-arrow">
+                <h1>Graduación Eliú</h1>
+                <div class="scroll-hint">↓</div>
+            </div>
+            <p class="subtitle">¡Celebremos este logro juntos!</p>
+        </header>
+
+        <section class="countdown-section">
+            <h2>Conteo Regresivo</h2>
+            <div class="countdown">
+                <div><span id="days">0</span><br>Días</div>
+                <div><span id="hours">0</span><br>Horas</div>
+                <div><span id="minutes">0</span><br>Minutos</div>
+                <div><span id="seconds">0</span><br>Segundos</div>
+            </div>
+        </section>
+
+        <section class="details">
+            <p>Queridos amigos y familia,</p>
+            <p>Con inmensa alegría los invito a una comida especial para celebrar mi graduación.</p>
+            <ul>
+                <li><strong>Fecha:</strong> Viernes 13 de marzo de 2026</li>
+                <li><strong>Hora:</strong> 8:00 pm</li>
+                <li><strong>Lugar:</strong> 42 Entre El Oro y Vacas Galindo</li>
+                <li><strong>Dress code:</strong> Elegante casual</li>
+            </ul>
+            <p>¡Será un honor tenerlos conmigo!</p>
+            <p class="signature">Con cariño,<br>Eliú 🎓✨</p>
+        </section>
+
+        <section class="map-section">
+            <h2>Mapa del Lugar</h2>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3987.058!2d-79.939517!3d-2.2023976!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x902d1f0b0b0b0b0b%3A0x0!2sLa+Libertad+615%2C+Guayaquil+090401%2C+Ecuador!5e0!3m2!1ses!2sec!4v1740960000000"
+                width="100%" height="400" style="border:0;border-radius:15px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+
+        <section class="music">
+            <audio id="bg-music" loop>
+                <source src="musica.mp3" type="audio/mpeg">
+            </audio>
+            <button id="music-btn">Reproducir Música</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
